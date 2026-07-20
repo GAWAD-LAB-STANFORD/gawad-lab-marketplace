@@ -1,0 +1,11 @@
+{
+  "name": "gawad-lab",
+  "owner": { "name": "Charles Gawad", "email": "cgawad@stanford.edu" },
+  "plugins": [
+    {
+      "name": "gawad-lab-toolkit",
+      "source": "./plugins/gawad-lab-toolkit",
+      "description": "Standardized Gawad Lab reporting skills: weekly plans, results reports, protocols, and project proposals in one uniform format."
+    }
+  ]
+}

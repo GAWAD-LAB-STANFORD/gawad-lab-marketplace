@@ -1,0 +1,7 @@
+{
+  "name": "gawad-lab-toolkit",
+  "version": "0.1.0",
+  "description": "Standardized Gawad Lab reporting for lab members — weekly plans, results reports, protocols, and project proposals, all produced in one uniform .docx format so everything reaches the PI looking the same.",
+  "author": { "name": "Gawad Lab, Stanford" },
+  "keywords": ["lab", "reporting", "single-cell", "weekly-report", "protocol", "cancer-genomics"]
+}
